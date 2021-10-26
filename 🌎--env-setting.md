@@ -1,4 +1,4 @@
-- make virtual env
+### make virtual env
     
     ```bash
     # make virtual env
@@ -12,28 +12,28 @@
     ```
     
 
-- django download
+### django download
     
     ```bash
     pip install django
     ```
     
 
-- start project
+### start project
     
     ```bash
     django-admin startproject config .
     ```
     
 
-- db
+### db
     
     ```bash
     python manage.py migrate
     ```
     
 
-- superuser
+### superuser
     
     ```bash
     python manage.py createsuperuser
@@ -43,7 +43,7 @@
     ```
     
 
-- run server
+### run server
     
     ```bash
     python manage.py runserver
