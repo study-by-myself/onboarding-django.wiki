@@ -12,15 +12,12 @@
 
 ## How to run
 
-- clone repository
+### clone repository
     
-    ```python
     git clone https://github.com/study-by-myself/onboarding-django.git
-    ```
     
-- virtual env settings
+### virtual env settings
     
-    ```python
     python3 -m venv venv
 
     # turn on
@@ -28,26 +25,22 @@
     
     # turn off
     deactivate
-    ```
     
-- pip install requirements
+### pip install requirements
     
-    ```python
     pip install -r requirements.txt
-    ```
+
     
-- db settings
+### db settings
     
-    ```python
     python manage.py makemigrations
     python manage.py migrate
-    ```
     
-- run server
     
-    ```python
+### run server
+    
     python manage.py runserver
-    ```
+    
     
 
 ## ERD
@@ -62,6 +55,13 @@
 - SQLite
 
 ## Directory Structure
+
+- config : project
+
+- board : post crud
+
+- sign : signup / sigin / signout
+
 
 ```python
 .
